@@ -11,7 +11,7 @@ import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarS
 import PricingCardOne from '@/components/sections/pricing/PricingCardOne';
 import ProductCardOne from '@/components/sections/product/ProductCardOne';
 import TestimonialCardTwo from '@/components/sections/testimonial/TestimonialCardTwo';
-import { Clock, Package, Zap } from "lucide-react";
+import { Clock, Package, Zap, MapPin, Phone } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -33,11 +33,11 @@ export default function LandingPage() {
       navItems={[
         { name: "Início", id: "hero" },
         { name: "Menu", id: "products" },
-        { name: "Depoimentos", id: "testimonials" },
+        { name: "Localização", id: "about" },
         { name: "Contato", id: "contact" },
       ]}
       button={{
-        text: "Pedir Agora",        href: "https://wa.me/5588999999999"}}
+        text: "Pedir Agora",        href: "https://wa.me/5588996249838"}}
       brandName="Recheio’s"
     />
   </div>
@@ -45,17 +45,13 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroCarouselLogo
       logoText="Recheio’s Lanchonete & Pizzaria"
-      description="Sabor de verdade, recheio de respeito. Pizza, pastel, tapioca e lanches feitos na hora com a qualidade que você merece."
+      description="Sabor de verdade, recheio de respeito. Pizza, pastel, tapioca e lanches rápidos. Pedidos ágeis direto pelo WhatsApp."
       buttons={[
-        { text: "Peça pelo WhatsApp", href: "https://wa.me/5588999999999" },
+        { text: "Pedir pelo WhatsApp", href: "https://wa.me/5588996249838" },
       ]}
       slides={[
         { imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150900878.jpg", imageAlt: "Nossas pizzas premium" },
         { imageSrc: "http://img.b2bpic.net/free-photo/young-strained-delivery-woman-wearing-red-polo-shirt-cap-medical-protective-mask-asking-signature-while-standing-with-stack-pizza-boxes-isolated-orange-background_141793-20236.jpg", imageAlt: "Pastéis recheados" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/homemade-pizza-wooden-cutting-board-pepper-garlic-tomatoes-isolated-dark-surface_179666-42241.jpg", imageAlt: "Tapiocas diferenciadas" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/vegetarian-pizza-with-zucchini-tomato-peppers-mushrooms_123827-22125.jpg", imageAlt: "Açaí de qualidade" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/young-delivery-man-red-polo-shirt-cap-standing-with-box-fresh-pizza-dissatisfied-closing-eyes-isolated-pink-background_141793-19544.jpg", imageAlt: "Lanches artesanais" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901149.jpg", imageAlt: "Ambiente familiar" },
       ]}
     />
   </div>
@@ -63,12 +59,14 @@ export default function LandingPage() {
   <div id="about" data-section="about">
       <MetricSplitMediaAbout
       useInvertedBackground={false}
-      title="Qualidade em Cada Detalhe"
-      description="Transformamos ingredientes frescos em experiências inesquecíveis. Nosso foco é a rapidez no delivery e a embalagem premium para que o sabor chegue intacto até sua mesa."
+      title="Onde Estamos"
+      description="Venha nos visitar ou peça para entregar na agilidade que você precisa. Nossa lanchonete está estrategicamente localizada para otimizar nossa logística de delivery."
       metrics={[
-        { value: "250+", title: "Avaliações 4.4" },
-        { value: "100%", title: "Sabor Artesanal" },
+        { value: "Rua Neném Marinheiro, 92", title: "Endereço" },
+        { value: "Centro, Várzea Alegre", title: "Local" },
       ]}
+      tag="Localização"
+      tagIcon={MapPin}
       imageSrc="http://img.b2bpic.net/free-photo/female-chef-sprinkles-fresh-rosemary-plated-dish-stove-top_482257-121108.jpg"
       mediaAnimation="slide-up"
       metricsAnimation="blur-reveal"
@@ -81,12 +79,12 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       features={[
-        { icon: Clock, title: "Rapidez Real", description: "Tempo monitorado e preparo ágil para chegar quentinho." },
-        { icon: Package, title: "Embalagem Premium", description: "Design pensado para preservar a integridade e temperatura." },
-        { icon: Zap, title: "Pedido Ágil", description: "Peça direto pelo WhatsApp em um único clique." },
+        { icon: Clock, title: "Rapidez em Primeiro Lugar", description: "Otimizamos nossa cozinha para reduzir drasticamente o tempo de espera." },
+        { icon: Package, title: "Embalagem Premium", description: "Seu lanche chega quentinho e impecável como se tivesse saído do forno." },
+        { icon: Zap, title: "WhatsApp Ágil", description: "Atendimento priorizado via WhatsApp para agilizar sua solicitação." },
       ]}
-      title="Por que escolher a Recheio’s?"
-      description="Estamos comprometidos em corrigir o atendimento, garantir embalagens premium e entregar o sabor mais recheado da cidade."
+      title="Nosso Comprometimento"
+      description="Entendemos suas críticas e mudamos nossa estratégia. Foco total em agilidade no preparo e entrega."
     />
   </div>
 
@@ -99,13 +97,9 @@ export default function LandingPage() {
       products={[
         { id: "p1", name: "Pizza Marguerita", price: "R$ 45,00", imageSrc: "http://img.b2bpic.net/free-photo/whole-slice-olive-pizza-wooden-board_114579-1143.jpg" },
         { id: "p2", name: "Pastel de Carne", price: "R$ 12,00", imageSrc: "http://img.b2bpic.net/free-photo/young-delivery-woman-blue-uniform-cap-wearing-glasses-holding-pizza-boxes-looking-them-intrigued-orange-wall_141793-64009.jpg" },
-        { id: "p3", name: "Tapioca de Frango", price: "R$ 15,00", imageSrc: "http://img.b2bpic.net/free-photo/seafood-pizza-with-shrimp-mussel-calamari-squid-cheese_141793-2273.jpg" },
-        { id: "p4", name: "Açaí Médio", price: "R$ 18,00", imageSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-male-courier-wearing-santa-hat-isolated_140725-101245.jpg" },
-        { id: "p5", name: "Pizza Calabresa", price: "R$ 48,00", imageSrc: "http://img.b2bpic.net/free-photo/view-delicious-pizza-anime-style_23-2151061986.jpg" },
-        { id: "p6", name: "X-Tudo Artesanal", price: "R$ 22,00", imageSrc: "http://img.b2bpic.net/free-photo/front-view-female-courier-mask-with-delivery-food-box-yellow-wall_179666-35007.jpg" },
       ]}
-      title="Nosso Cardápio"
-      description="Escolha entre pizzas clássicas, pastéis montáveis e muito mais."
+      title="Cardápio Rápido"
+      description="Sabores de qualidade com o preparo ágil que você busca."
     />
   </div>
 
@@ -115,11 +109,10 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       plans={[
-        { id: "basic", badge: "Popular", price: "R$ 40,00", subtitle: "Ganhe Refri", features: ["Pizza média", "Refrigerante 600ml", "Entrega rápida"] },
-        { id: "pro", badge: "Familiar", price: "R$ 85,00", subtitle: "Super Promo", features: ["Pizza grande", "Pastel acompanhamento", "Refrigerante 2L"] },
+        { id: "basic", badge: "Rápido", price: "R$ 40,00", subtitle: "Combos Especiais", features: ["Pizza média", "Refrigerante", "Entrega expressa"] },
       ]}
-      title="Combos Irresistíveis"
-      description="Peça um combo e ganhe benefícios exclusivos."
+      title="Combos Ágeis"
+      description="Opções perfeitas para quem tem fome e pressa."
     />
   </div>
 
@@ -129,14 +122,10 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       testimonials={[
-        { id: "1", name: "Ana Souza", role: "Cliente", testimonial: "Pizza muito boa, uma das melhores que já comi!", imageSrc: "http://img.b2bpic.net/free-photo/positive-curly-young-woman-with-dark-healthy-skin-smiles-pleasantly-sits-cafe-table-surrounded-with-delicious-dish-enjoys-recreation-time-restaurant-people-lifestyle-ethnicity-concept_273609-2096.jpg" },
-        { id: "2", name: "Carlos Lima", role: "Cliente", testimonial: "Pastéis deliciosos e preço ótimo.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-food-lover-eating_23-2149255927.jpg" },
-        { id: "3", name: "Mariana Silva", role: "Cliente", testimonial: "Ótimo lugar pra lanchar com a família.", imageSrc: "http://img.b2bpic.net/free-photo/curly-girl-with-beatiful-smile-keeping-cup-coffee-looking-camera_7502-9179.jpg" },
-        { id: "4", name: "João Santos", role: "Cliente", testimonial: "Entrega rápida e comida muito quente.", imageSrc: "http://img.b2bpic.net/free-photo/dark-skinned-afro-american-man-dressed-casually-sits-kitchen-with-tablet-computer-reads-news-online-when-his-wife-makes-sandwhiches_273609-8937.jpg" },
-        { id: "5", name: "Beatriz Rocha", role: "Cliente", testimonial: "Sempre recomendo os pastéis daqui.", imageSrc: "http://img.b2bpic.net/free-photo/side-view-women-eating-delicious-pizza_23-2150317067.jpg" },
+        { id: "1", name: "Ana Souza", role: "Cliente", testimonial: "Agora sim, meu pedido chegou super rápido!", imageSrc: "http://img.b2bpic.net/free-photo/positive-curly-young-woman-with-dark-healthy-skin-smiles-pleasantly-sits-cafe-table-surrounded-with-delicious-dish-enjoys-recreation-time-restaurant-people-lifestyle-ethnicity-concept_273609-2096.jpg" },
       ]}
       title="O que nossos clientes dizem"
-      description="Mais de 250 avaliações com média 4.4 de aprovação."
+      description="Melhoramos para entregar a melhor experiência na sua casa."
     />
   </div>
 
@@ -144,19 +133,19 @@ export default function LandingPage() {
       <ContactCenter
       useInvertedBackground={false}
       background={{ variant: "sparkles-gradient" }}
-      tag="Pedido Delivery"
-      title="Peça Agora no WhatsApp"
-      description="Estamos prontos para atender você. Clique abaixo e faça seu pedido."
-      buttonText="Falar com Atendente"
-      onSubmit={(email) => window.open('https://wa.me/5588999999999', '_blank')}
+      tag="Delivery Ágil"
+      title="Fale Conosco pelo WhatsApp"
+      description="Peça agora: (88) 99624-9838. Atendimento rápido e direto."
+      buttonText="Pedir via WhatsApp"
+      onSubmit={(email) => window.open('https://wa.me/5588996249838', '_blank')}
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterLogoEmphasis
       columns={[
-        { items: [{ label: "Menu", href: "#products" }, { label: "Depoimentos", href: "#testimonials" }] },
-        { items: [{ label: "WhatsApp", href: "https://wa.me/5588999999999" }, { label: "Privacidade", href: "#" }] },
+        { items: [{ label: "Cardápio", href: "#products" }, { label: "Contato", href: "https://wa.me/5588996249838" }] },
+        { items: [{ label: "Endereço: Rua Neném Marinheiro, 92" }] },
       ]}
       logoText="Recheio’s"
     />
